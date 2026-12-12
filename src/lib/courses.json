@@ -118,5 +118,27 @@
       "Gemütliche Weihnachtsstimmung in kleiner Runde",
       "Alle Zutaten und Drinks im Preis inklusive"
     ]
+  },
+  {
+    "slug": "pizzawerkstatt",
+    "title": "PIZZAWERKSTATT",
+    "shortDescription": "Teig kneten, Pizza belegen, im heißen Ofen backen und dann gemeinsam genießen. Vorher gibt's Antipasti, zum Schluss Tiramisu.",
+    "longDescription": "Gute Pizza braucht nicht viel: einen guten Teig, gute Zutaten und richtig Hitze. Genau darum geht's in der PIZZAWERKSTATT.\r\n\r\nZum Ankommen gibt's Antipasti. Dann starten wir mit dem Teig. Ich zeige dir meine eigene Mehlmischung und erkläre, worauf es beim Kneten, Gehen und Formen ankommt. Danach geht's ans Belegen, mit Fior di Latte, guter Tomatensauce und weiteren Zutaten aus dem Süden. Gebacken wird in den Ooni-Pizzaöfen, und in wenigen Minuten ist die Pizza fertig. Zum Abschluss gibt's Tiramisu.\r\n\r\nDu musst kein Profi sein, Spaß am Kochen reicht. Wir backen zusammen, essen zusammen und lassen den Abend in Ruhe ausklingen.\r\n\r\nPreis: 95 € p. P. inklusive aller Getränke.",
+    "date": "2027-01-16",
+    "time": "18 Uhr",
+    "price": 95,
+    "image": "/images/courses/pizzawerkstatt-1797076658582.png",
+    "instructor": "Fabry",
+    "hasFixedDate": true,
+    "category": "Italienisch",
+    "highlights": [
+      "Pizzateig von Grund auf, mit eigener Mehlmischung",
+      "Teig richtig formen, ohne Nudelholz",
+      "Belegen mit Fior di Latte und Zutaten aus dem Süden",
+      "Backen in den Ooni-Pizzaöfen",
+      "Tipps für richtig gute Pizza zu Hause",
+      "Gemeinsam essen und genießen",
+      "Antipasti als Vorspeise"
+    ]
   }
 ]
